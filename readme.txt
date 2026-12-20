@@ -2,7 +2,7 @@
 
           This software was made by Popov Evgeniy Alekseyevich
 
-                     Version 0.7.9.1
+                     Version 0.8
 
 System requirements.
 
@@ -17,12 +17,12 @@ The maximum password length is 99 characters.
 
 License.
 
-This program is distributed under the GNU GENERAL PUBLIC LICENSE.
+This program is distributed under the GNU GENERAL PUBLIC LICENSE (Version 2 or higher) terms.
 
 The source code.
 
 The code is included in the source.zip archive.
-It can be compiled under Lazarus 4.8 or higher.
+It can be compiled under Lazarus 5.0 RC1 or higher.
 
 Version history.
 
@@ -56,3 +56,4 @@ Version history.
 0.7.5: The user input validation has been improved.
 0.7.6-0.7.9: The small changes.
 0.7.9.1: The documentation has been updated.
+0.8: The small changes.

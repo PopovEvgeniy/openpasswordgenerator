@@ -12,18 +12,20 @@ unit quickpasswordgenerator;
 
 interface
 
+uses Math;
+
 function generate_password(const amount:Byte):string;
 
 implementation
 
 function generate_password(const amount:Byte):string;
-var index:Byte;
+var position:Byte;
 var target:string;
 begin
  target:='';
- for index:=1 to amount do
+ for position:=1 to amount do
  begin
-  target:=target+chr(Random(94)+33);
+  target:=target+chr(RandomRange(33,127));
  end;
  Result:=target;
 end;

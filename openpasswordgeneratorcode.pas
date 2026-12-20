@@ -1,7 +1,7 @@
 unit openpasswordgeneratorcode;
 
 {
- This sofware was made by Popov Evgeniy Alekseyevich.
+ This software was made by Popov Evgeniy Alekseyevich.
  It is distributed under the GNU GENERAL PUBLIC LICENSE (Version 2 or higher).
 }
 
@@ -48,7 +48,7 @@ implementation
 procedure TMainWindow.window_setup();
 begin
  Application.Title:='Open password generator';
- Self.Caption:='Open password generator 0.7.9';
+ Self.Caption:='Open password generator 0.8';
  Self.BorderStyle:=bsSizeable;
  Self.Font.Name:=Screen.MenuFont.Name;
  Self.Font.Size:=14;
